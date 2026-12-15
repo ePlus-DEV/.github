@@ -4,21 +4,21 @@ Hello World!!!
 
 ### #Blog posts
 
-- 🧰 [How to Check Your Google Account Country and Why It Matters for Google AI Subscriptions](https://eplus.dev/how-to-check-your-google-account-country-and-why-it-matters-for-google-ai-subscriptions) - 2026-12-10 
-- 😺 [Google AI Pro Student Offer: A Complete 4-Step Verification Guide](https://eplus.dev/google-ai-pro-student-offer-a-complete-4-step-verification-guide) - 2026-12-10 
-- 🗽 [Daily Tech Brief — 10/12/2026](https://eplus.dev/daily-tech-brief-10-12-2026) - 2026-12-10 
-- 🌜 [Daily Tech Brief — 09/12/2026](https://eplus.dev/daily-tech-brief-09-12-2026) - 2026-12-09 
-- 📝 [Daily Tech Brief — 05/12/2026](https://eplus.dev/daily-tech-brief-05-12-2026) - 2026-12-05 
-- 🚀 [Google AI Ultra 30TB: Plan A Subscription Guide with ePlus AI Toolkit](https://eplus.dev/google-ai-ultra-30tb-plan-a-subscription-guide-with-eplus-ai-toolkit) - 2026-12-04 
-- 💼 [Daily Tech Brief — 04/12/2026](https://eplus.dev/daily-tech-brief-04-12-2026) - 2026-12-04 
-- 🦣 [How to Change or Create a Google Payments Profile &lpar;2026 Guide&rpar;](https://eplus.dev/how-to-change-or-create-a-google-payments-profile-2026-guide) - 2026-12-04 
-- 👨‍🏫 [The Arcade Base Camp December 2026](https://eplus.dev/the-arcade-base-camp-december-2026) - 2026-12-03 
-- 🔭 [Google AI Ultra 30TB: New Surge MITM Response Rewrite](https://eplus.dev/google-ai-ultra-30tb-new-surge-mitm-response-rewrite) - 2026-12-03 
-- 🤡 [Daily Tech Brief — 03/12/2026](https://eplus.dev/daily-tech-brief-03-12-2026) - 2026-12-03 
-- 💡 [Google Gemini AI Plus, Pro &amp; Ultra: Get Your First Month From Just VND 13,000 With MoMo](https://eplus.dev/google-gemini-ai-plus-pro-ultra-get-your-first-month-from-just-vnd-13-000-with-momo) - 2026-12-02 
-- 🦣 [Daily Tech Brief — 02/12/2026](https://eplus.dev/daily-tech-brief-02-12-2026) - 2026-12-02 
-- 💪 [ChatGPT Plus for $10/Month: Get 50% Cashback with PayPal for 6 Months](https://eplus.dev/chatgpt-plus-for-10-month-get-50-cashback-with-paypal-for-6-months) - 2026-12-02 
-- 🤡 [Daily Tech Brief — 27/11/2026](https://eplus.dev/daily-tech-brief-27-11-2026) - 2026-11-27 
+- 🧰 [Daily Tech Brief — 15/12/2026](https://eplus.dev/daily-tech-brief-15-12-2026) - 2026-12-15 
+- 😺 [How to Claim Up to $840 in Free ChatGPT Business Credits](https://eplus.dev/how-to-claim-up-to-840-in-free-chatgpt-business-credits) - 2026-12-14 
+- 🗽 [Daily Tech Brief — 14/12/2026](https://eplus.dev/daily-tech-brief-14-12-2026) - 2026-12-14 
+- 🌜 [How to Check Your Google Account Country and Why It Matters for Google AI Subscriptions](https://eplus.dev/how-to-check-your-google-account-country-and-why-it-matters-for-google-ai-subscriptions) - 2026-12-10 
+- 📝 [Google AI Pro Student Offer: A Complete 4-Step Verification Guide](https://eplus.dev/google-ai-pro-student-offer-a-complete-4-step-verification-guide) - 2026-12-10 
+- 🚀 [Daily Tech Brief — 10/12/2026](https://eplus.dev/daily-tech-brief-10-12-2026) - 2026-12-10 
+- 💼 [Daily Tech Brief — 09/12/2026](https://eplus.dev/daily-tech-brief-09-12-2026) - 2026-12-09 
+- 🦣 [Daily Tech Brief — 05/12/2026](https://eplus.dev/daily-tech-brief-05-12-2026) - 2026-12-05 
+- 👨‍🏫 [Google AI Ultra 30TB: Plan A Subscription Guide with ePlus AI Toolkit](https://eplus.dev/google-ai-ultra-30tb-plan-a-subscription-guide-with-eplus-ai-toolkit) - 2026-12-04 
+- 🔭 [Daily Tech Brief — 04/12/2026](https://eplus.dev/daily-tech-brief-04-12-2026) - 2026-12-04 
+- 🤡 [How to Change or Create a Google Payments Profile &lpar;2026 Guide&rpar;](https://eplus.dev/how-to-change-or-create-a-google-payments-profile-2026-guide) - 2026-12-04 
+- 💡 [The Arcade Base Camp December 2026](https://eplus.dev/the-arcade-base-camp-december-2026) - 2026-12-03 
+- 🦣 [Google AI Ultra 30TB: New Surge MITM Response Rewrite](https://eplus.dev/google-ai-ultra-30tb-new-surge-mitm-response-rewrite) - 2026-12-03 
+- 💪 [Daily Tech Brief — 03/12/2026](https://eplus.dev/daily-tech-brief-03-12-2026) - 2026-12-03 
+- 🤡 [Google Gemini AI Plus, Pro &amp; Ultra: Get Your First Month From Just VND 13,000 With MoMo](https://eplus.dev/google-gemini-ai-plus-pro-ultra-get-your-first-month-from-just-vnd-13-000-with-momo) - 2026-12-02 
 
 
 <div align="right">
@@ -31,7 +31,7 @@ Hello World!!!
 
 
 <details>
-    <summary><b>Ho Chi Minh City, Vietnam - 14/12/2026 (<img src="https://cdn.weatherapi.com/weather/64x64/day/113.png" width="25" /> Sunny)</b>
+    <summary><b>Ho Chi Minh City, Vietnam - 15/12/2026 (<img src="https://cdn.weatherapi.com/weather/64x64/day/122.png" width="25" /> Overcast)</b>
     </summary>
 
     
@@ -42,25 +42,25 @@ Hello World!!!
     </tr>
     <tr>
         <th>Weather</th>
-        <td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/266.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/266.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/266.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/263.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/263.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td>
+        <td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td>
     </tr>
     <tr>
         <th>Condition</th>
-        <td width="200px">Overcast</td><td width="200px">Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Partly Cloudy</td><td width="200px">Cloudy</td><td width="200px">Overcast</td><td width="200px">Overcast</td><td width="200px">Cloudy</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Light drizzle</td><td width="200px">Light drizzle</td><td width="200px">Light drizzle</td><td width="200px">Patchy light drizzle</td><td width="200px">Patchy light drizzle</td><td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Partly Cloudy</td>
+        <td width="200px">Cloudy</td><td width="200px">Overcast</td><td width="200px">Overcast</td><td width="200px">Overcast</td><td width="200px">Overcast</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Overcast</td><td width="200px">Overcast</td><td width="200px">Overcast</td><td width="200px">Overcast</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Overcast</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td>
     </tr>
     <tr>
         <th>Temperature</th>
-        <td>27 °C</td><td>26.7 °C</td><td>26.5 °C</td><td>26.3 °C</td><td>26.1 °C</td><td>26.1 °C</td><td>26.3 °C</td><td>26.8 °C</td><td>28.5 °C</td><td>30.1 °C</td><td>31.7 °C</td><td>32.6 °C</td><td>33.3 °C</td><td>33.8 °C</td><td>32.3 °C</td><td>31.1 °C</td><td>29.9 °C</td><td>29.1 °C</td><td>28.3 °C</td><td>27.8 °C</td><td>27.5 °C</td><td>27.2 °C</td><td>27 °C</td><td>26.8 °C</td>
+        <td>26.5 °C</td><td>26.2 °C</td><td>25.9 °C</td><td>25.6 °C</td><td>25.3 °C</td><td>25.3 °C</td><td>25.3 °C</td><td>25.8 °C</td><td>27.6 °C</td><td>29.4 °C</td><td>31 °C</td><td>32.2 °C</td><td>33.2 °C</td><td>34.1 °C</td><td>34.3 °C</td><td>34.1 °C</td><td>33.4 °C</td><td>31.2 °C</td><td>29.6 °C</td><td>28.4 °C</td><td>28 °C</td><td>27.6 °C</td><td>27.2 °C</td><td>26.8 °C</td>
     </tr>
     <tr>
         <th>Wind</th>
-        <td>6.8 kph</td><td>6.1 kph</td><td>5.8 kph</td><td>5.4 kph</td><td>5 kph</td><td>5 kph</td><td>5.4 kph</td><td>5.4 kph</td><td>6.8 kph</td><td>6.8 kph</td><td>7.6 kph</td><td>8.3 kph</td><td>9 kph</td><td>10.1 kph</td><td>9.4 kph</td><td>8.3 kph</td><td>7.9 kph</td><td>8.3 kph</td><td>7.9 kph</td><td>7.6 kph</td><td>7.6 kph</td><td>7.2 kph</td><td>7.2 kph</td><td>7.6 kph</td>
+        <td>7.9 kph</td><td>6.5 kph</td><td>5.8 kph</td><td>5.4 kph</td><td>5 kph</td><td>5 kph</td><td>5.4 kph</td><td>5.8 kph</td><td>6.1 kph</td><td>6.1 kph</td><td>6.1 kph</td><td>6.1 kph</td><td>6.5 kph</td><td>7.6 kph</td><td>7.2 kph</td><td>7.6 kph</td><td>8.6 kph</td><td>10.1 kph</td><td>11.9 kph</td><td>13.3 kph</td><td>11.9 kph</td><td>10.4 kph</td><td>9 kph</td><td>7.6 kph</td>
     </tr>
 </table>
 
 
 <div align="right">
-    Updated at: 2026-12-13T23:37:34Z - by <a target="_blank"
+    Updated at: 2026-12-15T04:46:33Z - by <a target="_blank"
         href="https://github.com/ePlus-DEV/weather-forecast">ePlus-DEV/weather-forecast</a>
 </div>
 </details>
