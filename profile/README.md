@@ -4,21 +4,21 @@ Hello World!!!
 
 ### #Blog posts
 
-- 🧰 [Chuyện gì đang xảy ra với hệ thống ngân hàng toàn cầu vào cuối năm 2026?](https://eplus.dev/chuyen-gi-dang-xay-ra-voi-he-thong-ngan-hang-toan-cau-vao-cuoi-nam-2026) - 2026-12-24 
-- 😺 [MoMo Honeypot: Bẫy an ninh mạng hay sự cố rò rỉ dữ liệu?](https://eplus.dev/momo-honeypot-bay-an-ninh-mang-hay-su-co-ro-ri-du-lieu) - 2026-12-24 
-- 🗽 [Daily Tech Brief — 24/12/2026](https://eplus.dev/daily-tech-brief-24-12-2026) - 2026-12-24 
-- 🌜 [Daily Tech Brief — 23/12/2026](https://eplus.dev/daily-tech-brief-23-12-2026) - 2026-12-23 
-- 📝 [Daily Tech Brief — 22/12/2026](https://eplus.dev/daily-tech-brief-22-12-2026) - 2026-12-22 
-- 🚀 [Daily Tech Brief — 21/12/2026](https://eplus.dev/daily-tech-brief-21-12-2026) - 2026-12-21 
-- 💼 [Daily Tech Brief — 20/12/2026](https://eplus.dev/daily-tech-brief-20-12-2026) - 2026-12-20 
-- 🦣 [Daily Tech Brief — 19/12/2026](https://eplus.dev/daily-tech-brief-19-12-2026) - 2026-12-19 
-- 👨‍🏫 [Daily Tech Brief — 18/12/2026](https://eplus.dev/daily-tech-brief-18-12-2026) - 2026-12-18 
-- 🔭 [Daily Tech Brief — 17/12/2026](https://eplus.dev/daily-tech-brief-17-12-2026-nextjs-security-workers-udp-raven-1) - 2026-12-17 
-- 🤡 [Daily Tech Brief — 16/12/2026](https://eplus.dev/daily-tech-brief-16-12-2026) - 2026-12-16 
-- 💡 [Daily Tech Brief — 15/12/2026](https://eplus.dev/daily-tech-brief-15-12-2026) - 2026-12-15 
-- 🦣 [How to Claim Up to $840 in Free ChatGPT Business Credits](https://eplus.dev/how-to-claim-up-to-840-in-free-chatgpt-business-credits) - 2026-12-14 
-- 💪 [Daily Tech Brief — 14/12/2026](https://eplus.dev/daily-tech-brief-14-12-2026) - 2026-12-14 
-- 🤡 [How to Check Your Google Account Country and Why It Matters for Google AI Subscriptions](https://eplus.dev/how-to-check-your-google-account-country-and-why-it-matters-for-google-ai-subscriptions) - 2026-12-10 
+- 🧰 [Daily Tech Brief — 25/12/2026](https://eplus.dev/daily-tech-brief-25-12-2026) - 2026-12-25 
+- 😺 [Chuyện gì đang xảy ra với hệ thống ngân hàng toàn cầu vào cuối năm 2026?](https://eplus.dev/chuyen-gi-dang-xay-ra-voi-he-thong-ngan-hang-toan-cau-vao-cuoi-nam-2026) - 2026-12-24 
+- 🗽 [MoMo Honeypot: Bẫy an ninh mạng hay sự cố rò rỉ dữ liệu?](https://eplus.dev/momo-honeypot-bay-an-ninh-mang-hay-su-co-ro-ri-du-lieu) - 2026-12-24 
+- 🌜 [Daily Tech Brief — 24/12/2026](https://eplus.dev/daily-tech-brief-24-12-2026) - 2026-12-24 
+- 📝 [Daily Tech Brief — 23/12/2026](https://eplus.dev/daily-tech-brief-23-12-2026) - 2026-12-23 
+- 🚀 [Daily Tech Brief — 22/12/2026](https://eplus.dev/daily-tech-brief-22-12-2026) - 2026-12-22 
+- 💼 [Daily Tech Brief — 21/12/2026](https://eplus.dev/daily-tech-brief-21-12-2026) - 2026-12-21 
+- 🦣 [Daily Tech Brief — 20/12/2026](https://eplus.dev/daily-tech-brief-20-12-2026) - 2026-12-20 
+- 👨‍🏫 [Daily Tech Brief — 19/12/2026](https://eplus.dev/daily-tech-brief-19-12-2026) - 2026-12-19 
+- 🔭 [Daily Tech Brief — 18/12/2026](https://eplus.dev/daily-tech-brief-18-12-2026) - 2026-12-18 
+- 🤡 [Daily Tech Brief — 17/12/2026](https://eplus.dev/daily-tech-brief-17-12-2026-nextjs-security-workers-udp-raven-1) - 2026-12-17 
+- 💡 [Daily Tech Brief — 16/12/2026](https://eplus.dev/daily-tech-brief-16-12-2026) - 2026-12-16 
+- 🦣 [Daily Tech Brief — 15/12/2026](https://eplus.dev/daily-tech-brief-15-12-2026) - 2026-12-15 
+- 💪 [How to Claim Up to $840 in Free ChatGPT Business Credits](https://eplus.dev/how-to-claim-up-to-840-in-free-chatgpt-business-credits) - 2026-12-14 
+- 🤡 [Daily Tech Brief — 14/12/2026](https://eplus.dev/daily-tech-brief-14-12-2026) - 2026-12-14 
 
 
 <div align="right">
@@ -42,25 +42,25 @@ Hello World!!!
     </tr>
     <tr>
         <th>Weather</th>
-        <td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/200.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/266.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/266.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/263.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/263.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/386.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/149.png"></img></td>
+        <td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/149.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/143.png"></img></td>
     </tr>
     <tr>
         <th>Condition</th>
-        <td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Thundery outbreaks in nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Light drizzle</td><td width="200px">Light drizzle</td><td width="200px">Patchy light drizzle</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy light drizzle</td><td width="200px">Patchy light rain in area with thunder</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Smoky haze</td>
+        <td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Cloudy</td><td width="200px">Smoky haze</td><td width="200px">Mist</td>
     </tr>
     <tr>
         <th>Temperature</th>
-        <td>26.6 °C</td><td>26.4 °C</td><td>26.1 °C</td><td>25.9 °C</td><td>25.7 °C</td><td>25.7 °C</td><td>25.6 °C</td><td>25.9 °C</td><td>27.6 °C</td><td>29.2 °C</td><td>30.7 °C</td><td>31.9 °C</td><td>33 °C</td><td>33.8 °C</td><td>32.5 °C</td><td>31.1 °C</td><td>30 °C</td><td>29.4 °C</td><td>28.5 °C</td><td>27.3 °C</td><td>27 °C</td><td>26.8 °C</td><td>26.4 °C</td><td>26.3 °C</td>
+        <td>26.6 °C</td><td>26.4 °C</td><td>26.1 °C</td><td>25.9 °C</td><td>25.5 °C</td><td>25.4 °C</td><td>25.4 °C</td><td>25.7 °C</td><td>27.3 °C</td><td>29 °C</td><td>30.6 °C</td><td>31.7 °C</td><td>32.6 °C</td><td>33.2 °C</td><td>32.3 °C</td><td>31.4 °C</td><td>30.8 °C</td><td>30 °C</td><td>29.3 °C</td><td>28.2 °C</td><td>27.6 °C</td><td>27.2 °C</td><td>26.9 °C</td><td>26.5 °C</td>
     </tr>
     <tr>
         <th>Wind</th>
-        <td>5.8 kph</td><td>5 kph</td><td>3.6 kph</td><td>4 kph</td><td>5 kph</td><td>5.8 kph</td><td>6.1 kph</td><td>6.5 kph</td><td>7.2 kph</td><td>7.2 kph</td><td>7.2 kph</td><td>7.2 kph</td><td>7.9 kph</td><td>8.3 kph</td><td>6.8 kph</td><td>7.6 kph</td><td>10.4 kph</td><td>7.6 kph</td><td>6.5 kph</td><td>4 kph</td><td>3.6 kph</td><td>2.2 kph</td><td>1.4 kph</td><td>1.8 kph</td>
+        <td>5.8 kph</td><td>5 kph</td><td>3.6 kph</td><td>4 kph</td><td>5.8 kph</td><td>6.1 kph</td><td>6.5 kph</td><td>6.8 kph</td><td>7.6 kph</td><td>7.6 kph</td><td>8.3 kph</td><td>8.6 kph</td><td>8.6 kph</td><td>9 kph</td><td>5.4 kph</td><td>3.2 kph</td><td>3.6 kph</td><td>3.6 kph</td><td>5 kph</td><td>4 kph</td><td>3.2 kph</td><td>2.9 kph</td><td>3.6 kph</td><td>1.4 kph</td>
     </tr>
 </table>
 
 
 <div align="right">
-    Updated at: 2026-12-24T22:38:24Z - by <a target="_blank"
+    Updated at: 2026-12-25T15:35:11Z - by <a target="_blank"
         href="https://github.com/ePlus-DEV/weather-forecast">ePlus-DEV/weather-forecast</a>
 </div>
 </details>
